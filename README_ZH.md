@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OWNER/portpeek/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/OWNER/portpeek/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/Mahoro-Kano/portpeek/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Mahoro-Kano/portpeek/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Python versions" src="https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue">
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey">
   <img alt="Dependencies" src="https://img.shields.io/badge/dependencies-0-brightgreen">
@@ -53,13 +53,13 @@ Are you sure you want to terminate 1 process(es)? [y/N] y
 ## 安装
 
 ```bash
-pip install git+https://github.com/OWNER/portpeek.git
+pip install git+https://github.com/Mahoro-Kano/portpeek.git
 ```
 
 或从源码安装：
 
 ```bash
-git clone https://github.com/OWNER/portpeek.git
+git clone https://github.com/Mahoro-Kano/portpeek.git
 cd portpeek
 pip install .
 ```

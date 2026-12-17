@@ -5,7 +5,7 @@ Thanks for your interest in contributing! Bug reports, ideas and pull requests a
 ## Development setup
 
 ```bash
-git clone https://github.com/OWNER/portpeek.git
+git clone https://github.com/Mahoro-Kano/portpeek.git
 cd portpeek
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate

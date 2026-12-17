@@ -33,10 +33,10 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/OWNER/portpeek"
-Repository = "https://github.com/OWNER/portpeek"
-Issues = "https://github.com/OWNER/portpeek/issues"
-Changelog = "https://github.com/OWNER/portpeek/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Mahoro-Kano/portpeek"
+Repository = "https://github.com/Mahoro-Kano/portpeek"
+Issues = "https://github.com/Mahoro-Kano/portpeek/issues"
+Changelog = "https://github.com/Mahoro-Kano/portpeek/blob/main/CHANGELOG.md"
 
 [project.scripts]
 portpeek = "portpeek.cli:main"
