@@ -1,0 +1,6 @@
+"System Idle Process","0","Services","0","8 K","Unknown","NT AUTHORITY\SYSTEM","0:00:00","N/A"
+"System","4","Services","0","3,120 K","Unknown","N/A","0:00:00","N/A"
+"svchost.exe","1100","Services","0","20,000 K","Unknown","NT AUTHORITY\SYSTEM","0:00:01","N/A"
+"postgres.exe","3300","Services","0","15,000 K","Unknown","NT AUTHORITY\NETWORK SERVICE","0:00:02","N/A"
+"node.exe","4242","Console","1","50,000 K","Running","DESKTOP-ABC\alice","0:00:03","N/A"
+"python.exe","5252","Console","1","30,000 K","Running","DESKTOP-ABC\bob","0:00:01","N/A"

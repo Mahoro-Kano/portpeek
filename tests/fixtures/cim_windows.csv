@@ -1,0 +1,9 @@
+"ProcessId","ParentProcessId","Name","CommandLine"
+"0","0","System Idle Process",
+"4","0","System",
+"980","820","lsass.exe","C:\Windows\system32\lsass.exe"
+"1100","820","svchost.exe","C:\Windows\system32\svchost.exe -k RPCSS -p"
+"3300","820","postgres.exe","\"C:\Program Files\PostgreSQL\16\bin\postgres.exe\" -D \"C:\Program Files\PostgreSQL\16\data\""
+"4000","1200","cmd.exe","\"C:\Windows\system32\cmd.exe\" "
+"4242","4000","node.exe","node  server.js"
+"5252","4000","python.exe","python -m http.server 8080"

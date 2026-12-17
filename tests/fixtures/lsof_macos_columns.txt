@@ -1,0 +1,6 @@
+COMMAND     PID  USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+launchd       1  root   12u  IPv6 0x1a2b3c4d5e6f7788      0t0  TCP *:22 (LISTEN)
+node        777 alice   18u  IPv4 0x2b3c4d5e6f778899      0t0  TCP 127.0.0.1:3000 (LISTEN)
+node        777 alice   19u  IPv6 0x3c4d5e6f778899aa      0t0  TCP [::1]:3000 (LISTEN)
+Python      888   bob    5u  IPv6 0x4d5e6f778899aabb      0t0  TCP *:8000 (LISTEN)
+rapportd    450 alice   10u  IPv4 0x5e6f778899aabbcc      0t0  TCP 192.168.1.10:55000->1.2.3.4:443 (ESTABLISHED)
