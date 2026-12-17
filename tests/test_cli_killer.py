@@ -284,7 +284,10 @@ class CliTests(unittest.TestCase):
         self.assertFalse(cli.color_enabled(io.StringIO(), False))
         self.assertFalse(cli.color_enabled(mock.Mock(isatty=lambda: True), True))
         self.assertFalse(cli.color_enabled(mock.Mock(isatty=lambda: True), False, {"NO_COLOR": "1"}))
-        self.assertTrue(cli.color_enabled(mock.Mock(isatty=lambda: True), False, {}))
+        # On Windows, colour also depends on the console supporting VT sequences;
+        # stub that probe so the test checks the TTY/flag logic on every platform.
+        with mock.patch.object(cli, "_enable_windows_vt", return_value=True):
+            self.assertTrue(cli.color_enabled(mock.Mock(isatty=lambda: True), False, {}))
         self.assertTrue(cli.color_enabled(io.StringIO(), False, {"FORCE_COLOR": "1"}))
 
     def test_colored_table(self):
